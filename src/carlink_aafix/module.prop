@@ -1,0 +1,6 @@
+id=carlink_aafix
+name=Car Link AA Stuck-Connection Watchdog
+version=v6
+versionCode=9
+author=srgwidowmaker
+description=Fixes wireless Android Auto hanging on "Waiting for the device to connect" on FYT/ATOTO units: when the phone joins the hotspot but no AA stream starts, restarts Car Link (com.syu.carlink). Log: /data/local/tmp/carlink_aafix.log
